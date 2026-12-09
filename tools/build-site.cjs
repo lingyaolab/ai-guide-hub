@@ -198,6 +198,7 @@ function injectCommon(g) {
             "</body>",
             '  <a class="hub-back" href="/">← 全部教程</a>\n' +
               '  <div class="ad-slot" data-ad-slot="article-bottom"></div>\n' +
+              '  <div class="hub-icp"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">豫ICP备2026064004号-1</a></div>\n' +
               '  <script src="/assets/ads.js" defer></script>\n' +
               "  </body>"
           );

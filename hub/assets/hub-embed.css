@@ -29,6 +29,18 @@
 }
 .ad-slot:empty { display: none; }
 
+.hub-icp {
+  max-width: 820px;
+  margin: 18px auto 0;
+  padding: 0 20px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.hub-icp a { color: inherit; }
+.hub-icp a:hover { color: #4d7c0f; }
+
 @media (max-width: 560px) {
   .hub-back { right: 10px; bottom: 10px; padding: 7px 10px; }
 }

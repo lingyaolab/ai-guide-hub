@@ -199,7 +199,7 @@ function injectCommon(g) {
         if (!s.includes("hub-embed.css")) {
           s = s.replace(
             "</head>",
-            '  <link rel="stylesheet" href="/assets/hub-embed.css" />\n  </head>'
+            '  <link rel="stylesheet" href="/assets/hub-embed.css?v=20261214" />\n  </head>'
           );
           s = s.replace(
             "</body>",

@@ -189,6 +189,13 @@ function injectCommon(g) {
             changed = true;
           }
         }
+        if (!s.includes("/assets/analytics.js")) {
+          s = s.replace(
+            "</head>",
+            '  <script src="/assets/analytics.js" defer></script>\n  </head>'
+          );
+          changed = true;
+        }
         if (!s.includes("hub-embed.css")) {
           s = s.replace(
             "</head>",

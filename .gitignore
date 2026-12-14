@@ -10,3 +10,4 @@ target/
 
 dist/
 .cache/
+ai-guide-hub-dist-*.zip

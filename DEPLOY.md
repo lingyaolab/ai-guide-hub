@@ -64,7 +64,15 @@ GitHub Pages 只建议做预览。正式站、备案与广告放阿里云。
 ```html
 <a class="hub-back" href="/">← 全部教程</a>
 <div class="ad-slot" data-ad-slot="article-bottom"></div>
-<div class="hub-icp"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">豫ICP备2026064004号-1</a></div>
+<footer class="hub-footer">
+  <span>AI 应用开发教程 · 从选型到项目</span>
+  <span>
+    <a href="https://github.com/lingyaolab">lingyaolab</a> ·
+    <a href="/about.html">版本与来源</a> ·
+    <a href="/about.html#sponsor">赞助</a> ·
+    <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">豫ICP备2026064004号-1</a>
+  </span>
+</footer>
 <script src="/assets/ads.js" defer></script>
 ```
 

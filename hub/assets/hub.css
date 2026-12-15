@@ -196,6 +196,7 @@ td code, p code, li code { background: var(--panel-2); border: 1px solid var(--l
 .site-footer { border-top: 1px solid var(--line-soft); margin-top: 40px; padding: 28px 22px 38px; color: var(--faint); font-size: 13px; }
 .footer-inner { max-width: var(--max); margin: 0 auto; display: flex; gap: 16px; justify-content: space-between; flex-wrap: wrap; }
 .footer-inner a { color: var(--muted); }
+.beian-icon { width: 18px; height: 20px; vertical-align: -4px; margin-right: 4px; }
 
 .search-wrap { position: fixed; inset: 0; z-index: 80; display: none; background: rgba(5,7,9,0.72); padding: 10vh 18px; }
 .search-wrap.open { display: block; }

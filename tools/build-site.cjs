@@ -199,7 +199,7 @@ function injectCommon(g) {
         if (!s.includes("hub-embed.css")) {
           s = s.replace(
             "</head>",
-            '  <link rel="stylesheet" href="/assets/hub-embed.css?v=20261214" />\n  </head>'
+            '  <link rel="stylesheet" href="/assets/hub-embed.css?v=20261215" />\n  </head>'
           );
           s = s.replace(
             "</body>",
@@ -212,7 +212,7 @@ function injectCommon(g) {
               '      <a href="/about.html">版本与来源</a> ·\n' +
               '      <a href="/about.html#sponsor">赞助</a> ·\n' +
               '      <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">豫ICP备2026064004号-1</a> ·\n' +
-              '      <a href="https://beian.mps.gov.cn/#/query/webSearch?code=41152602000326" target="_blank" rel="noopener noreferrer">豫公网安备41152602000326号</a>\n' +
+              '      <a href="https://beian.mps.gov.cn/#/query/webSearch?code=41152602000326" target="_blank" rel="noopener noreferrer"><img class="beian-icon" src="/assets/mps-icon.png" alt="公安备案" width="18" height="20" />豫公网安备41152602000326号</a>\n' +
               '    </span>\n' +
               '  </footer>\n' +
               '  <script src="/assets/ads.js" defer></script>\n' +
